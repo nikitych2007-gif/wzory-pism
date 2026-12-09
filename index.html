@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wzory Pism — польские письма за 2 минуты</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap hrow">
+    <h1>✉️ Wzory Pism</h1>
+    <div class="langs"><button data-lang="ru">RU</button><button data-lang="uk">UA</button></div>
+  </div>
+  <p class="wrap sub" data-t="sub"></p>
+</header>
+
+<main class="wrap">
+  <section id="list"></section>
+
+  <section id="editor" hidden>
+    <button class="back" data-t="back"></button>
+    <h2 id="tTitle"></h2>
+    <div class="cols">
+      <form id="form" class="card"></form>
+      <div>
+        <div class="card">
+          <div class="bar"><b data-t="letterPl"></b>
+            <span><button id="copy" data-t="copy"></button> <button id="print" data-t="print"></button></span></div>
+          <pre id="out" class="reply"></pre>
+        </div>
+        <div class="card">
+          <b data-t="translation"></b>
+          <pre id="trans" class="reply muted"></pre>
+        </div>
+        <div class="card tips"><b data-t="tips"></b><ul id="tips"></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <p class="disclaimer" data-t="disclaimer"></p>
+</main>
+
+<div id="pay" class="modal" hidden>
+  <div class="card mbox">
+    <h3 data-t="payTitle"></h3>
+    <p data-t="payText"></p>
+    <a id="buyLink" class="buy" href="#" target="_blank" rel="noopener" data-t="buy"></a>
+    <p class="small" data-t="haveCode"></p>
+    <div class="row"><input id="code" placeholder="XXXX-XXXX"><button id="unlock" data-t="unlock"></button></div>
+    <p id="codeMsg" class="small"></p>
+    <button class="close" data-t="close"></button>
+  </div>
+</div>
+
+<script src="templates.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
